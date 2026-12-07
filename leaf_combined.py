@@ -9,7 +9,7 @@ from ultralytics import YOLO
 model = YOLO("runs/segment/train-7/weights/best.pt")
 
 # Open the video
-video = cv2.VideoCapture("leaves_video.mp4")
+video = cv2.VideoCapture("flight_19691231_160057.avi")
 
 if not video.isOpened():
     raise RuntimeError("Could not open video")
